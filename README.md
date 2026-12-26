@@ -2,6 +2,10 @@
   <img src="terminal.svg" width="100%" alt="Terminal animada: Carlos, estudiante de Ingeniería en Ciberseguridad. Desarrollo web, cloud y seguridad desde el diseño.">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cira-yt/Cira-yt/salida/buscaminas.svg" width="100%" alt="Buscaminas que se juega solo, ambientado como un escaneo de red">
+</p>
+
 ## 👋 Sobre mí
 
 Soy Carlos, estudiante de **Ingeniería en Ciberseguridad**. Me interesa construir aplicaciones pensando en la seguridad desde el diseño, desde el código hasta la infraestructura.

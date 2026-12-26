@@ -1,0 +1,35 @@
+name: Buscaminas diario
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - buscaminas.py
+      - .github/workflows/buscaminas.yml
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Generar las partidas de hoy
+        run: |
+          mkdir salida
+          python3 buscaminas.py --salida salida/buscaminas.svg
+      - name: Guardar la imagen en la rama salida
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd salida
+          git init -q -b salida
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add buscaminas.svg
+          git commit -q -m "Partidas de hoy"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" salida
