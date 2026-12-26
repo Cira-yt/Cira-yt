@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="terminal.svg" width="100%" alt="Terminal animada: Carlos, estudiante de Ingeniería en Ciberseguridad. Desarrollo web, cloud y seguridad desde el diseño.">
+  <img src="terminal.svg" width="100%" alt="Terminal animada: Carlos. Ciberseguridad y desarrollo web. Cloud y seguridad desde el diseño.">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 ## 👋 Sobre mí
 
-Soy Carlos, estudiante de **Ingeniería en Ciberseguridad**. Me interesa construir aplicaciones pensando en la seguridad desde el diseño, desde el código hasta la infraestructura.
+Soy Carlos y me enfoco en **ciberseguridad y desarrollo web**. Me interesa construir aplicaciones pensando en la seguridad desde el diseño, desde el código hasta la infraestructura.
 
 📌 Abierto a oportunidades de **práctica profesional** y trabajo.
 
