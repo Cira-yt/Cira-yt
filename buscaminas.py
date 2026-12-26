@@ -19,7 +19,7 @@ from math import comb
 INICIO = datetime.date(2026, 12, 26)  # día 0 del marcador
 PARTIDAS_POR_DIA = 4
 UNA_VICTORIA_CADA = 20
-VELOCIDAD = 0.9                       # 1 = normal, menos = más lento
+VELOCIDAD = 1                      
 
 LADO = 9
 MINAS = 10
