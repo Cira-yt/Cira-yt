@@ -10,7 +10,7 @@
 
 Soy Carlos y me enfoco en **ciberseguridad y desarrollo web**. Me interesa construir aplicaciones pensando en la seguridad desde el diseño, desde el código hasta la infraestructura.
 
-📌 Abierto a oportunidades de **práctica profesional** y trabajo.
+📌 Abierto a oportunidades de trabajo.
 
 ## 🛠️ Tecnologías
 
