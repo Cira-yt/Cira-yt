@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="368" viewBox="0 0 850 368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="16">
+<style>
+.l0p,.l0{animation:ver .01s 0.60s both}
+.c0{opacity:0;animation:t0 0.54s 0.90s steps(6) both}
+@keyframes t0{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(61.6px)}}
+.l1{animation:ver .4s 1.79s both}
+.l2p,.l2{animation:ver .01s 2.24s both}
+.c2{opacity:0;animation:t2 1.26s 2.54s steps(14) both}
+@keyframes t2{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(138.4px)}}
+.l3{animation:ver .4s 4.15s both}
+.l4{animation:ver .4s 4.60s both}
+.l5p,.l5{animation:ver .01s 5.05s both}
+.c5{opacity:0;animation:t5 1.44s 5.35s steps(16) both}
+@keyframes t5{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(157.6px)}}
+.l6{animation:ver .4s 7.14s both}
+.fin{animation:ver .01s 7.59s both}
+.cur{animation:parpadeo 1s steps(1) infinite}
+@keyframes ver{from{opacity:0}to{opacity:1}}
+@keyframes parpadeo{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="849" height="367" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 40H849" stroke="#30363d"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="44" cy="20" r="6" fill="#ffbd2e"/><circle cx="64" cy="20" r="6" fill="#27c93f"/>
+<text x="425.0" y="25" fill="#8b949e" font-size="13" text-anchor="middle">carlos@github: ~</text>
+<text x="30" y="80" fill="#3fb950" class="l0p">$</text>
+<text x="49.2" y="80" fill="#e6edf3" textLength="57.6" lengthAdjust="spacingAndGlyphs" class="l0">whoami</text>
+<rect x="49.2" y="63" width="61.6" height="23" fill="#0d1117" class="c0"/>
+<text x="30" y="114" fill="#58a6ff" textLength="153.6" lengthAdjust="spacingAndGlyphs" class="l1">Carlos (Cira-yt)</text>
+<text x="30" y="158" fill="#3fb950" class="l2p">$</text>
+<text x="49.2" y="158" fill="#e6edf3" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="l2">cat perfil.txt</text>
+<rect x="49.2" y="141" width="138.4" height="23" fill="#0d1117" class="c2"/>
+<text x="30" y="192" fill="#e6edf3" textLength="403.2" lengthAdjust="spacingAndGlyphs" class="l3">Estudiante de Ingeniería en Ciberseguridad</text>
+<text x="30" y="226" fill="#8b949e" textLength="480.0" lengthAdjust="spacingAndGlyphs" class="l4">Desarrollo web · Cloud · Seguridad desde el diseño</text>
+<text x="30" y="270" fill="#3fb950" class="l5p">$</text>
+<text x="49.2" y="270" fill="#e6edf3" textLength="153.6" lengthAdjust="spacingAndGlyphs" class="l5">cat objetivo.txt</text>
+<rect x="49.2" y="253" width="157.6" height="23" fill="#0d1117" class="c5"/>
+<text x="30" y="304" fill="#3fb950" textLength="537.6" lengthAdjust="spacingAndGlyphs" class="l6">Buscando práctica profesional y oportunidades de trabajo</text>
+<text x="30" y="338" fill="#3fb950" class="fin">$</text>
+<g class="fin"><rect x="49.2" y="323" width="10" height="19" fill="#e6edf3" class="cur"/></g>
+</svg>
