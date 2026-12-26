@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/Cira-yt/Cira-yt/salida/buscaminas.svg" width="100%" alt="Buscaminas que se juega solo, ambientado como un escaneo de red">
 </p>
 
-## 👋 Sobre mí
+## Sobre mí 🗿
 
 Soy Carlos y me enfoco en **ciberseguridad y desarrollo web**. Me interesa construir aplicaciones pensando en la seguridad desde el diseño, desde el código hasta la infraestructura.
 
